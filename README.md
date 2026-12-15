@@ -10,6 +10,7 @@
 | [0169-majority-element](https://github.com/P-VINOTHINI-2007/leetcode/tree/main/0169-majority-element/) | Easy |
 | [0268-missing-number](https://github.com/P-VINOTHINI-2007/leetcode/tree/main/0268-missing-number/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/P-VINOTHINI-2007/leetcode/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [1472-design-browser-history](https://github.com/P-VINOTHINI-2007/leetcode/tree/main/1472-design-browser-history/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -71,4 +72,24 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/P-VINOTHINI-2007/leetcode/tree/main/0169-majority-element/) | Easy |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1472-design-browser-history](https://github.com/P-VINOTHINI-2007/leetcode/tree/main/1472-design-browser-history/) | Medium |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1472-design-browser-history](https://github.com/P-VINOTHINI-2007/leetcode/tree/main/1472-design-browser-history/) | Medium |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1472-design-browser-history](https://github.com/P-VINOTHINI-2007/leetcode/tree/main/1472-design-browser-history/) | Medium |
+## Doubly-Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1472-design-browser-history](https://github.com/P-VINOTHINI-2007/leetcode/tree/main/1472-design-browser-history/) | Medium |
+## Data Stream
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1472-design-browser-history](https://github.com/P-VINOTHINI-2007/leetcode/tree/main/1472-design-browser-history/) | Medium |
 <!---LeetCode Topics End-->
